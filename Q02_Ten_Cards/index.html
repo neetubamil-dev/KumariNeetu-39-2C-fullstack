@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ten Cards Layout</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>My Ten Cards</h1>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://picsum.photos/seed/nature/300/200" alt="Nature">
+            <h2>Nature</h2>
+            <p>Nature provides fresh air, greenery and beauty.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/seed/mountain/300/200" alt="Mountain">
+            <h2>Mountains</h2>
+            <p>Mountains are beautiful natural formations.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/seed/ocean/300/200" alt="Ocean">
+            <h2>Ocean</h2>
+            <p>Oceans cover a large part of our planet.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/seed/forest/300/200" alt="Forest">
+            <h2>Forest</h2>
+            <p>Forests provide shelter to many animals.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/seed/city/300/200" alt="City">
+            <h2>City</h2>
+            <p>Cities are centres of modern development.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/seed/technology/300/200" alt="Technology">
+            <h2>Technology</h2>
+            <p>Technology makes our lives easier.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/seed/education/300/200" alt="Education">
+            <h2>Education</h2>
+            <p>Education helps us gain knowledge.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/seed/sports/300/200" alt="Sports">
+            <h2>Sports</h2>
+            <p>Sports keep our body healthy and active.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/seed/travel/300/200" alt="Travel">
+            <h2>Travel</h2>
+            <p>Travel helps us explore new places.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/seed/animals/300/200" alt="Animals">
+            <h2>Animals</h2>
+            <p>Animals are an important part of nature.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ten Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="cards" aria-label="Ten number cards"></main>
+  <script>
+    const cards = document.querySelector('.cards');
+    for (let i = 1; i <= 10; i++) {
+      const card = document.createElement('article');
+      card.className = 'card';
+      card.textContent = i;
+      cards.appendChild(card);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+<%- include('partials/header') %><h1>Our Services</h1><table><tr><th>Service</th><th>Price (Rs.)</th></tr><% services.forEach(service => { %><tr><td><%= service.name %></td><td><%= service.price %></td></tr><% }); %></table><%- include('partials/footer') %>

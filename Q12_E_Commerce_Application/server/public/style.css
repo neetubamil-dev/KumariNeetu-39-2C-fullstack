@@ -1,0 +1,5 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; }
+header { display:flex; justify-content:space-between; align-items:center; background:#2d3436; color:white; padding:16px 30px; }
+header a { color:white; }.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; max-width:1000px; margin:30px auto; }
+article, main { background:white; } article { padding:20px; border-radius:10px; } main { max-width:800px; margin:30px auto; padding:20px; }
+button { padding:8px 14px; cursor:pointer; }

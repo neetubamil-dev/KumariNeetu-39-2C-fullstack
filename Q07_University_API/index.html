@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>University Finder</h1>
+    <form id="search-form">
+      <input id="country" type="text" placeholder="Country (for example India)" required>
+      <button type="submit">Search</button>
+    </form>
+    <p id="status"></p>
+    <table>
+      <thead><tr><th>#</th><th>University</th><th>Website</th><th>State / Province</th></tr></thead>
+      <tbody id="results"></tbody>
+    </table>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

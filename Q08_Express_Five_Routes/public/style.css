@@ -1,0 +1,7 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f7f7f7; }
+nav { background: #2d3436; padding: 14px; }
+nav a { color: #fff; text-decoration: none; margin-right: 18px; }
+main { padding: 25px; min-height: 60vh; }
+footer { background: #dfe6e9; text-align: center; padding: 12px; }
+table { border-collapse: collapse; background: white; } th, td { border: 1px solid #bbb; padding: 8px 12px; }
+input, textarea { display: block; width: min(300px, 90vw); padding: 8px; margin: 8px 0; } button { padding: 8px 18px; }

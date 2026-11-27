@@ -1,0 +1,68 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: lightgray;
+}
+
+/* Outer Circle */
+.outer-circle {
+    width: 60px;
+    height: 60px;
+    background-color: red;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Middle Circle */
+.middle-circle {
+    width: 40px;
+    height: 40px;
+    background-color: yellow;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Inner Circle */
+.inner-circle {
+    width: 20px;
+    height: 20px;
+    background-color: blue;
+    border-radius: 50%;
+}
+
+/* Center Alignment */
+.circle-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #f4f4f4;
+}
+.container {
+  position: relative;
+  width: 60px;
+  height: 60px;
+}
+.circle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+.c30 { width: 60px; height: 60px; background: #e74c3c; }
+.c20 { width: 40px; height: 40px; background: #f1c40f; }
+.c10 { width: 20px; height: 20px; background: #2980b9; }
